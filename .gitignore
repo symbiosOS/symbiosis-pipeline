@@ -1,0 +1,24 @@
+# User payload fixtures (never public)
+u_*.json
+*_payload.json
+*_payload.*.json
+
+# Backup/pre-patch snapshots
+*.PRE_*
+*.phase1a_baseline
+*_BACKUP_*
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.env*
+
+# OS
+.DS_Store
+Thumbs.db
